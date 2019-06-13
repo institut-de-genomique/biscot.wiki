@@ -1,5 +1,3 @@
-## Installation
-
 BiSCoT comes in the form of a Python3 script with some Python and software dependencies. In order to run it correctly, you will need :
 - Python 3 (tested with Python 3.6)
 - virtualenv (bundled with Python, starting from Python 3.5)
