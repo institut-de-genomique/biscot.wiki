@@ -8,6 +8,11 @@ This archive contains :
 
 All these files (except for the contigs) were generated during a Bionano scaffolding thanks to the maps ([BsPQI map](http://bnxinstall.com/publicdatasets/v3/NA12878_BSPQI_pipeline_results.tar.gz) and [DLE map](http://bnxinstall.com/publicdatasets/DLS/20180413_NA12878_S3_compressed.tar.gz)) that we downloaded from the Bionano Genomics website ([link](https://bionanogenomics.com/library/datasets/)).
 
+The steps indicated below can also be used to reproduce the results we obtained in the article on the three plant genomes by using these download links:
+* [Brassica rapa](http://www.genoscope.cns.fr/externe/plants/data_BiSCoT/data_Brapa.tar.gz)
+* [Brassica oleracea](http://www.genoscope.cns.fr/externe/plants/data_BiSCoT/data_Boleracea.tar.gz)
+* [Musa schizocarpa](http://www.genoscope.cns.fr/externe/plants/data_BiSCoT/data_Mschizocarpa.tar.gz)
+
 ## Data retrieval
 
 Create a `data` folder, download and decompress the files:
