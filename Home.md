@@ -1,3 +1,5 @@
+**The wiki refers to version 1.0 of BiSCoT and is not suitable for versions>1.0. Pages will be updated shortly.**
+
 Welcome to the BiSCoT wiki!
 
 BiSCoT is a software that uses informations produced by a pre-existing assembly based on optical maps as input and improves the contiguity and the quality of the generated assembly. Its primary goal is to resolve 'negative gaps' created by the Bionano scaffolder. These gaps are created when the Bionano scaffolder detects an overlap between two contig maps.
